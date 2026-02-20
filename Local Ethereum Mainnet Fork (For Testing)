@@ -1,0 +1,5 @@
+mkdir evm-fork
+cd evm-fork
+npm init -y
+npm install --save-dev hardhat
+npx hardhat
